@@ -1,0 +1,20 @@
+# Database and login are on Supabase, so there is no database container.
+services:
+  api:
+    build: ./backend
+    env_file: [./backend/.env]
+    environment: { EMBEDDED_WORKER: "0", CORS_ORIGIN: "http://localhost:8080" }
+    ports: ["8000:8000"]
+  worker:                     # scale with: docker compose up --scale worker=3
+    build: ./backend
+    command: python -m app.worker
+    env_file: [./backend/.env]
+    restart: unless-stopped
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: "http://localhost:8000"
+        VITE_SUPABASE_URL: ${VITE_SUPABASE_URL:-}
+        VITE_SUPABASE_KEY: ${VITE_SUPABASE_KEY:-}
+    ports: ["8080:80"]

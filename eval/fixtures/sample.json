@@ -1,0 +1,30 @@
+{
+ "requirements": [
+  {
+   "text": "Python and FastAPI in production",
+   "importance": "must",
+   "keywords": [
+    "python",
+    "fastapi"
+   ]
+  },
+  {
+   "text": "Docker deployment",
+   "importance": "must",
+   "keywords": [
+    "docker"
+   ]
+  }
+ ],
+ "resumes": [
+  {
+   "id": "sample1",
+   "split": "test",
+   "text": "Sample Person\\nBuilt and deployed 4 FastAPI services in Python handling 20k requests a day. Containerised with Docker on AWS. Sample Person\\nBuilt and deployed 4 FastAPI services in Python handling 20k requests a day. Containerised with Docker on AWS. Sample Person\\nBuilt and deployed 4 FastAPI services in Python handling 20k requests a day. Containerised with Docker on AWS. ",
+   "labels": {
+    "0": "met",
+    "1": "met"
+   }
+  }
+ ]
+}

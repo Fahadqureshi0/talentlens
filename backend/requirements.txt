@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+gunicorn
+sqlalchemy>=2
+pydantic>=2
+pymupdf
+httpx
+pyjwt[crypto]
+python-multipart
+pytest
+psycopg[binary]
+pymysql
+cryptography
+python-dotenv
