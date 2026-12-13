@@ -15,7 +15,7 @@ The LLM reads. The code verifies and scores. The recruiter decides.
 </div>
 
 <p align="center">
-  <img src="documents/dashboard.png.png" alt="TalentLens dashboard in dark mode with live pipeline stats, activity chart and score distribution" width="900">
+  <img src="Dashboard.png.png" alt="TalentLens dashboard in dark mode with live pipeline stats, activity chart and score distribution" width="900">
 </p>
 
 ---
